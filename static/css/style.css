@@ -1,0 +1,80 @@
+:root {
+  /* Layout Backgrounds */
+  --bg-main: #f8fafc;         /* Soft slate off-white for main body */
+  --bg-card: #ffffff;         /* Pure white for dashboard cards, tables, panels */
+  --bg-sidebar: #0f172a;      /* Deep slate/navy for a premium dark sidebar */
+  
+  /* Semantic Brand Accents */
+  --primary: #3b82f6;         /* Professional Blue (Primary Buttons, Active Links) */
+  --primary-light: #eff6ff;   /* Soft blue mist (Hover states, Active row backgrounds) */
+  --primary-dark: #1d4ed8;    /* Darker blue for button hover actions */
+  
+  /* Status Colors (HRM Essential) */
+  --success: #10b981;         /* Present, Approved leaves, Clocked-In (Emerald Green) */
+  --success-light: #ecfdf5;   /* Light green badge background */
+  --warning: #f59e0b;         /* Pending approvals, On-Hold (Amber/Yellow) */
+  --danger: #ef4444;          /* Absent, Rejected leaves, Termination (Red) */
+  
+  /* Basic Utilities */
+  --white: #ffffff;
+  --border-color: #e2e8f0;    /* Clean divider line for headers and tables */
+  
+  /* Typography */
+  --text-heading: #0f172a;    /* Deep slate black for sharp headings, names, titles */
+  --text-body: #475569;       /* Muted slate gray for roles, emails, descriptions */
+  --text-muted: #94a3b8;      /* Light gray for timestamps, breadcrumbs, placeholders */
+}
+
+@font-face {
+    font-family: "GeorgiaPro";
+    src: url("../font/fonts.com-Georgia-Pro-Light.otf") format("opentype");
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: "GeorgiaPro";
+    src: url("../font/fonts.com-Georgia-Pro-Regular.otf") format("opentype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "GeorgiaPro";
+    src: url("../font/fonts.com-Georgia-Pro-Semi-Bold.otf") format("opentype");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "GeorgiaPro";
+    src: url("../font/fonts.com-Georgia-Pro-Black.otf") format("opentype");
+    font-weight: 900;
+}
+
+@font-face {
+    font-family: "GeorgiaProCond";
+    src: url("../font/fonts.com-Georgia-Pro-Cond.otf") format("opentype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "GeorgiaProCond";
+    src: url("../font/fonts.com-Georgia-Pro-Cond-Light.otf") format("opentype");
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: "GeorgiaProCond";
+    src: url("../font/fonts.com-Georgia-Pro-Cond-Semi-Bold.otf") format("opentype");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "GeorgiaProCond";
+    src: url("../font/fonts.com-Georgia-Pro-Cond-Black.otf") format("opentype");
+    font-weight: 900;
+}
+
+body {
+    font-family: "GeorgiaPro", serif;
+    background: var(--bg-main);
+    text: var(--text-body);
+}
